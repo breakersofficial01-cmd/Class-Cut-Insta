@@ -1,0 +1,11 @@
+{
+  "name": "khonij-upadan-mcq",
+  "template": "breaking-school",
+  "video": "input/khonij-upadan.mp4",
+  "videoY": 640,
+  "tag": "জীববিজ্ঞান | খাদ্য, পুষ্টি এবং পরিপাক",
+  "headline": "<span class=\"en\">MCQ Type :</span> <span class=\"hl\">উদ্ভিদের খনিজ পুষ্টি</span>",
+  "cta": "পুরো ক্লাস ও <span class=\"hl\">দাগানো বই</span> কমেন্টে👇",
+  "footer": "এমন টাইপভিত্তিক MCQ Solving এর জন্য ফলো করো <span class=\"brand\">Breaking School</span>",
+  "logo": "assets/breaking-school-logo.svg"
+}
