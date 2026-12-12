@@ -31,7 +31,7 @@ finished reel without asking for anything else.** Use the defaults below for wha
 | Field | Meaning | Default when user doesn't give it |
 |---|---|---|
 | `tag` | small amber pill under the logo | `<বিষয়> \| <অধ্যায়>` e.g. `জীববিজ্ঞান \| দৃঢ়তা প্রদান ও চলন` |
-| `headline` | big title | `<span class="en">MCQ Type :</span> <span class="hl">টপিক</span>` |
+| `headline` | big title | `<span class="en">MCQ Type :</span><br><span class="hl">টপিক</span>` |
 | `card` | optional white summary card `{title, lines[]}` | omit (only use if the user gives key points; max 3 lines) |
 | `cta` | outlined amber box | `পুরো ক্লাস ও <span class="hl">দাগানো বই</span> কমেন্টে👇` |
 | `footer` | follow line | `এমন টাইপভিত্তিক MCQ Solving এর জন্য ফলো করো <span class="brand">Breaking School</span>` |
@@ -42,6 +42,7 @@ finished reel without asking for anything else.** Use the defaults below for wha
 
 Markup: `<span class="hl">…</span>` = amber highlight (+underline in headline);
 `<span class="en">…</span>` = English in Poppins inside the headline; `<span class="brand">…</span>` = amber brand name.
+Always put `<br>` after `MCQ Type :</span>` so the headline is two lines (a short topic would otherwise sit on one edge-to-edge line and leave a gap above the video).
 Highlight only 1–2 key words per line. Use Unicode sub/superscripts directly (CO₂, H⁺).
 
 ## Locked design decisions (approved by the owner — don't change without being asked)
